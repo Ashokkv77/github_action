@@ -1,1 +1,18 @@
 # github_action
+
+name: My First GitHub Action
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Print Hello
+        run: echo "Hello from GitHub Actions!"
